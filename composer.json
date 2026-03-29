@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "itsazni/ukk",
+    "name": "aurelllia/uqq",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework (laravel/react-starter-kit).",
+    "description": "project pengaduan sekolah.",
     "keywords": [
         "laravel",
         "framework"
